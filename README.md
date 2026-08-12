@@ -160,14 +160,6 @@ these rules for anything that doesn't match a pattern.
   etc.) and probably a proper PII-detection library as a second layer,
   not just regex.
 
-## AI-tool usage
-
-Built with help from Claude (Anthropic) for structuring the pipeline,
-writing/debugging the regex patterns, and drafting this README. I went
-through the actual dataset by hand first to figure out the template
-structure and category boundaries before any code was written, and I can
-walk through and explain every rule in here.
-
 ## Deploying the demo
 
 `app.py` only depends on the json files already in `outputs/`, so it
