@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ item_type|capitalize }}s</h1>
+<p>
+  <a href="/tasks-events?type=task">tasks</a> &middot;
+  <a href="/tasks-events?type=event">events</a>
+</p>
+<table>
+<tr>
+  <th>ID</th><th>Title</th>
+  {% if item_type == 'task' %}<th>Deadline</th>{% else %}<th>Date</th><th>Time</th><th>Location</th>{% endif %}
+  <th>Priority</th><th>Source</th>
+</tr>
+{% for r in rows %}
+<tr>
+  <td>{{ r.item_id }}</td>
+  <td>{{ r.title }}</td>
+  {% if item_type == 'task' %}
+    <td>{{ r.deadline or 'unresolved' }}</td>
+  {% else %}
+    <td>{{ r.date or 'unresolved' }}</td><td>{{ r.time or '-' }}</td><td>{{ r.location or '-' }}</td>
+  {% endif %}
+  <td><span class="badge">{{ r.priority }}</span></td>
+  <td>{{ r.source_message_id }}</td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Lookup: {{ mid }}</h1>
+{% if not result %}
+  <p>No message found with that ID.</p>
+{% else %}
+  <p><b>Category:</b> {{ result.category.replace('_',' ') }} ({{ "%.2f"|format(result.confidence) }})</p>
+  <p><b>Reason:</b> {{ result.reason }}</p>
+  <p><b>Message:</b> {{ result.message_preview }}</p>
+
+  {% if items %}
+  <h3>Extracted tasks/events</h3>
+  <ul>{% for i in items %}<li>{{ i.item_id }} - {{ i.title }} ({{ i.type }}, priority: {{ i.priority }})</li>{% endfor %}</ul>
+  {% endif %}
+
+  {% if sens %}
+  <h3>Sensitive info</h3>
+  <ul>{% for s in sens %}<li>{{ s.sensitivity_type }} - risk {{ s.risk }} - {{ s.recommended_action }}</li>{% endfor %}</ul>
+  {% endif %}
+{% endif %}
+<p><a href="/">back</a></p>
+{% endblock %}

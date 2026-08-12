@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Message pipeline demo</h1>
+<p>{{ total }} messages processed &middot; {{ task_count }} tasks &middot; {{ event_count }} events &middot; {{ sensitive_count }} sensitive hits</p>
+
+<div>
+  {% for c, n in counts.items() %}
+  <a class="cat" href="/messages?category={{ c }}"><b>{{ n }}</b>{{ c.replace('_', ' ') }}</a>
+  {% endfor %}
+</div>
+
+<h3>Look up a message</h3>
+<form action="/lookup" method="get">
+  <input class="search" name="id" placeholder="e.g. MSG_0001">
+  <button type="submit">Search</button>
+</form>
+{% endblock %}

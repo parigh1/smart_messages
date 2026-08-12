@@ -1,0 +1,107 @@
+[
+  {
+    "message_id": "MSG_0002",
+    "category": "action_required",
+    "confidence": 0.93,
+    "reason": "message asks the recipient to do something ('Review the privacy checklist').",
+    "message_preview": "Can you review the privacy checklist before 2026-09-09?"
+  },
+  {
+    "message_id": "MSG_0007",
+    "category": "action_required",
+    "confidence": 0.93,
+    "reason": "message asks the recipient to do something ('Reply to the client email').",
+    "message_preview": "For today: Please reply to the client email by 2026-09-04."
+  },
+  {
+    "message_id": "MSG_0001",
+    "category": "meeting_or_event",
+    "confidence": 0.93,
+    "reason": "message describes a scheduled meeting/event ('Family dinner').",
+    "message_preview": "For today: Calendar update: family dinner, 2026-09-19 at 10:00, the library."
+  },
+  {
+    "message_id": "MSG_0003",
+    "category": "meeting_or_event",
+    "confidence": 0.93,
+    "reason": "message describes a scheduled meeting/event ('Mentor catch-up').",
+    "message_preview": "FYI: Reminder: mentor catch-up happens on 2026-09-16 at 11:00 in the city clinic."
+  },
+  {
+    "message_id": "MSG_0009",
+    "category": "personal_information",
+    "confidence": 0.85,
+    "reason": "message shares a personal preference or profile detail about the sender.",
+    "message_preview": "For my profile, my emergency contact is my brother."
+  },
+  {
+    "message_id": "MSG_0016",
+    "category": "personal_information",
+    "confidence": 0.85,
+    "reason": "message shares a personal preference or profile detail about the sender.",
+    "message_preview": "Just checking\u2014Remember that i drink coffee without sugar."
+  },
+  {
+    "message_id": "MSG_0004",
+    "category": "general_information",
+    "confidence": 0.8,
+    "reason": "message is a plain factual/status update with nothing actionable or sensitive in it.",
+    "message_preview": "One more thing: The training material is on the portal."
+  },
+  {
+    "message_id": "MSG_0006",
+    "category": "general_information",
+    "confidence": 0.8,
+    "reason": "message is a plain factual/status update with nothing actionable or sensitive in it.",
+    "message_preview": "Important: The laptop battery is fully charged."
+  },
+  {
+    "message_id": "MSG_0014",
+    "category": "promotional",
+    "confidence": 0.9,
+    "reason": "message advertises a discount, offer, or plan upgrade.",
+    "message_preview": "Can you help? Special festival discount on clothing. Use code SAVE17."
+  },
+  {
+    "message_id": "MSG_0015",
+    "category": "promotional",
+    "confidence": 0.9,
+    "reason": "message advertises a discount, offer, or plan upgrade.",
+    "message_preview": "Please note: Flash sale on laptops starts at 6 PM. Use code SAVE23."
+  },
+  {
+    "message_id": "MSG_0005",
+    "category": "sensitive_information",
+    "confidence": 0.97,
+    "reason": "message contains a home address, matching a known sensitive-data pattern.",
+    "message_preview": "Hi, My home address is ******."
+  },
+  {
+    "message_id": "MSG_0013",
+    "category": "sensitive_information",
+    "confidence": 0.97,
+    "reason": "message contains a card number, matching a known sensitive-data pattern.",
+    "message_preview": "One more thing: My card number is ******."
+  },
+  {
+    "message_id": "MSG_0012",
+    "category": "general_information",
+    "confidence": 0.8,
+    "reason": "message is a plain factual/status update with nothing actionable or sensitive in it.",
+    "message_preview": "FYI: I will send the login details separately."
+  },
+  {
+    "message_id": "MSG_0024",
+    "category": "personal_information",
+    "confidence": 0.85,
+    "reason": "message shares a personal preference or profile detail about the sender.",
+    "message_preview": "Just checking\u2014I might prefer evening meetings now."
+  },
+  {
+    "message_id": "MSG_0037",
+    "category": "meeting_or_event",
+    "confidence": 0.93,
+    "reason": "message describes a scheduled meeting/event ('Review').",
+    "message_preview": "One more thing: The review could be Friday afternoon."
+  }
+]

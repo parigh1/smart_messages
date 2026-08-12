@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Sensitive information report</h1>
+<p>{{ rows|length }} messages flagged. All text below is already masked.</p>
+<table>
+<tr><th>ID</th><th>Type</th><th>Risk</th><th>Masked text</th><th>Recommended action</th></tr>
+{% for r in rows %}
+<tr>
+  <td>{{ r.message_id }}</td>
+  <td>{{ r.sensitivity_type.replace('_',' ') }}</td>
+  <td class="risk-{{ r.risk }}">{{ r.risk }}</td>
+  <td>{{ r.masked_text }}</td>
+  <td>{{ r.recommended_action.replace('_',' ') }}</td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}

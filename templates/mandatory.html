@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Mandatory demo IDs</h1>
+<table>
+<tr><th>ID</th><th>Category</th><th>Confidence</th><th>Message / reason</th></tr>
+{% for r in rows %}
+<tr>
+  <td>{{ r.message_id }}</td>
+  <td>{{ r.category.replace('_',' ') }}</td>
+  <td>{{ "%.2f"|format(r.confidence) }}</td>
+  <td>{{ r.message_preview }}<br><small>{{ r.reason }}</small></td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}

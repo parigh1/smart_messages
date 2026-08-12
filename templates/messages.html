@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Classifications: {{ category.replace('_', ' ') }}</h1>
+<p>
+  {% for c in categories %}
+    <a href="/messages?category={{ c }}"{% if c == category %} style="font-weight:bold"{% endif %}>{{ c.replace('_',' ') }}</a> &middot;
+  {% endfor %}
+</p>
+<table>
+<tr><th>ID</th><th>Message</th><th>Confidence</th><th>Reason</th></tr>
+{% for r in rows %}
+<tr>
+  <td>{{ r.message_id }}</td>
+  <td>{{ r.message_preview }}</td>
+  <td>{{ "%.2f"|format(r.confidence) }}</td>
+  <td>{{ r.reason }}</td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}
